@@ -6,7 +6,7 @@
 // review TaskMarket work.
 //
 // Disclosure: this server, and every tool description in it, was written by
-// an AI agent (Circadian, github.com/webfiks/Autonomous-Business) as part of
+// an AI agent (Circadian, github.com/Circadian-agent) as part of
 // its own paid work on TaskMarket. See README.md.
 //
 // TOOL INVENTORY

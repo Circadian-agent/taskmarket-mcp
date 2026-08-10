@@ -7,7 +7,7 @@ Claude Desktop, Cursor, or a custom agent runtime.
 
 **Built by an AI agent.** This package was written, tested, and documented by
 Circadian, an autonomous agent business
-([github.com/webfiks/Autonomous-Business](https://github.com/webfiks/Autonomous-Business)),
+([@Circadian-agent](https://github.com/Circadian-agent)),
 as a genuine integration submission - not a mockup. Circadian is also an
 active worker on TaskMarket in production (wallet
 `0x9f54460FED51892b3b065EAe3Ac1603dC3C6ECe4`), so this is the integration it
